@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://glamxpress.in/sitemap.xml
