@@ -66,7 +66,7 @@ const ServicesPage: React.FC = () => {
               </ul>
               <div className="mt-12">
                 <a 
-                  href="https://wa.me/918920625248?text=Hi%20I%20want%20to%20book%20Makeup%20Service"
+                  href="https://wa.me/919312622229?text=Hi%20GlamXpress!%20I%20want%20to%20book%20Bridal%20Makeup.%20Please%20share%20availability%20and%20pricing."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 px-8 py-4 bg-pink-600 text-white font-black rounded-2xl hover:bg-pink-700 transition-all shadow-lg shadow-pink-500/30"
@@ -116,7 +116,7 @@ const ServicesPage: React.FC = () => {
               </ul>
               <div className="mt-12">
                 <a 
-                  href="https://wa.me/918920625248?text=Hi%20I%20want%20to%20book%20Hairstyling%20Service"
+                  href="https://wa.me/919312622229?text=Hi%20GlamXpress!%20I%20want%20to%20book%20Hair%20Styling.%20Please%20help%20me."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 px-8 py-4 bg-purple-600 text-white font-black rounded-2xl hover:bg-purple-700 transition-all shadow-lg shadow-purple-500/30"
@@ -144,7 +144,7 @@ const ServicesPage: React.FC = () => {
             We offer customized beauty packages for weddings, parties, and special events. Contact us for a personalized quote.
           </p>
           <a 
-            href="https://wa.me/918920625248"
+            href="https://wa.me/919312622229?text=Hi%20GlamXpress!%20I%20have%20an%20enquiry%20regarding%20your%20services."
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-10 py-5 bg-white text-pink-600 font-black rounded-2xl hover:bg-pink-50 transition-colors relative z-10 shadow-xl"

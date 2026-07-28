@@ -68,7 +68,7 @@ const PromoPopup: React.FC = () => {
               <motion.a
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
-                href="https://wa.me/918920625248?text=Hello%20GlamXpress%20I%20want%20to%20book%20a%20service"
+                href="https://wa.me/919312622229?text=Hi%20GlamXpress!%20I%20am%20ready%20to%20book%20my%20appointment."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center justify-center gap-3 w-full py-5 bg-white text-pink-600 font-black rounded-2xl shadow-xl hover:bg-pink-50 transition-all text-lg"

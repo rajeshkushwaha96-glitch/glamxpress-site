@@ -111,14 +111,14 @@ export const PROFESSIONALS: Professional[] = [
   },
   {
     id: 'p2',
-    name: 'Shivani',
+    name: 'Shivani Shakya',
     mobile: '919876543211', // Dummy Indian number
     city: 'Delhi',
     areas: ['Sonia Vihar', 'Khajuri', 'Yamuna Vihar', 'East Delhi'],
     isAvailable: true,
     rating: 4.7,
     jobsCompleted: 98,
-    image: 'https://picsum.photos/200/200?random=11',
+    image: '/artists/shivani-shakya-1.jpg',
   },
   {
     id: 'p3',

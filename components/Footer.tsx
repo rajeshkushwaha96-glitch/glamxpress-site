@@ -26,8 +26,8 @@ const Footer: React.FC = () => {
                 <User className="h-5 w-5" />
               </div>
               <div>
-                <p className="text-gray-500 text-[10px] uppercase font-black tracking-widest">Owner</p>
-                <p className="font-bold text-sm">Raveena Shakya</p>
+                <p className="text-gray-500 text-[10px] uppercase font-black tracking-widest">Founder & Lead Makeup Artist</p>
+                <p className="font-bold text-sm">Shivani Shakya</p>
               </div>
             </div>
           </div>
@@ -40,6 +40,7 @@ const Footer: React.FC = () => {
               <li><Link to="/services" className="text-gray-400 hover:text-pink-500 transition-colors text-sm font-medium">Services</Link></li>
               <li><a href="#gallery" className="text-gray-400 hover:text-pink-500 transition-colors text-sm font-medium">Gallery</a></li>
               <li><a href="#pricing" className="text-gray-400 hover:text-pink-500 transition-colors text-sm font-medium">Pricing</a></li>
+              <li><a href="#artist" className="text-gray-400 hover:text-pink-500 transition-colors text-sm font-medium">Meet Your Artist</a></li>
               <li><Link to="/contact" className="text-gray-400 hover:text-pink-500 transition-colors text-sm font-medium">Contact</Link></li>
             </ul>
           </div>
@@ -54,7 +55,7 @@ const Footer: React.FC = () => {
                 </div>
                 <div>
                   <p className="text-gray-500 text-[10px] uppercase font-black tracking-widest">Phone</p>
-                  <a href="tel:8920625248" className="text-gray-300 font-bold text-sm hover:text-pink-500 transition-colors">8920625248</a>
+                  <a href="tel:+919312622229" className="text-gray-300 font-bold text-sm hover:text-pink-500 transition-colors">9312622229</a>
                 </div>
               </li>
               <li className="flex items-start gap-4 group">
@@ -73,7 +74,7 @@ const Footer: React.FC = () => {
                 <div>
                   <p className="text-gray-500 text-[10px] uppercase font-black tracking-widest">WhatsApp</p>
                   <a 
-                    href="https://wa.me/918920625248?text=Hi%20I%20want%20to%20book%20GlamXpress%20beauty%20service" 
+                    href="https://wa.me/919312622229?text=Hi%20GlamXpress!%20I%20would%20like%20to%20know%20more%20about%20your%20beauty%20services." 
                     target="_blank" 
                     rel="noopener noreferrer"
                     className="text-gray-300 font-bold text-sm hover:text-[#25D366] transition-colors"
@@ -90,7 +91,7 @@ const Footer: React.FC = () => {
             <h3 className="text-white font-black text-lg mb-8 tracking-tight">Follow Us</h3>
             <div className="flex gap-4">
               <a 
-                href="https://www.instagram.com/" 
+                href="https://www.instagram.com/glamxpress.in/" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="w-12 h-12 rounded-2xl bg-white/5 flex items-center justify-center text-gray-400 hover:bg-pink-500 hover:text-white transition-all duration-300 border border-white/10 group"
@@ -98,7 +99,7 @@ const Footer: React.FC = () => {
                 <Instagram className="h-6 w-6 group-hover:scale-110 transition-transform"/>
               </a>
               <a 
-                href="https://wa.me/918920625248" 
+                href="https://wa.me/919312622229?text=Hi%20GlamXpress!%20I%20would%20like%20to%20know%20more%20about%20your%20beauty%20services." 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="w-12 h-12 rounded-2xl bg-white/5 flex items-center justify-center text-gray-400 hover:bg-[#25D366] hover:text-white transition-all duration-300 border border-white/10 group"

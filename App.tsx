@@ -15,7 +15,7 @@ import AdminPage from './pages/AdminPage';
 const ContactPlaceholder = () => (
   <div className="min-h-[50vh] flex flex-col items-center justify-center p-8 text-center dark:bg-gray-900">
     <h1 className="text-3xl font-bold text-gray-900 dark:text-white mb-4">Contact Support</h1>
-    <p className="text-gray-600 dark:text-gray-300">For immediate assistance, please call +91 8920625248 or email glamxpress.beauty@gmail.com</p>
+    <p className="text-gray-600 dark:text-gray-300">For immediate assistance, please call +91 9312622229 or email glamxpress.beauty@gmail.com</p>
   </div>
 );
 
@@ -47,7 +47,7 @@ const App: React.FC = () => {
             damping: 20,
             delay: 1 
           }}
-          href="https://wa.me/918920625248?text=Hi%20I%20want%20to%20book%20GlamXpress%20beauty%20service"
+          href="https://wa.me/919312622229?text=Hello%20GlamXpress!%20I%20would%20like%20to%20book%20a%20beauty%20service."
           target="_blank"
           rel="noopener noreferrer"
           className="fixed bottom-8 right-8 bg-[#25D366] text-white p-5 rounded-full shadow-[0_20px_50px_rgba(37,211,102,0.4)] hover:bg-[#20bd5a] transition-all z-[100] flex items-center justify-center group"

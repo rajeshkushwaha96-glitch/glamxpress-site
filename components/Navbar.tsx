@@ -12,6 +12,7 @@ const Navbar: React.FC = () => {
     { name: 'Services', path: '/services' },
     { name: 'Gallery', path: '/#gallery' },
     { name: 'Pricing', path: '/#pricing' },
+    { name: 'Meet Artist', path: '/#artist' },
     { name: 'Contact', path: '/contact' },
   ];
 
@@ -74,7 +75,7 @@ const Navbar: React.FC = () => {
             <motion.a
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              href="https://wa.me/918920625248"
+              href="https://wa.me/919312622229?text=Hi%20GlamXpress!%20I%20would%20like%20to%20book%20an%20appointment."
               target="_blank"
               rel="noopener noreferrer"
               className="bg-gradient-to-r from-pink-500 to-purple-600 text-white px-8 py-3 rounded-full text-sm font-black shadow-lg shadow-pink-500/25 hover:shadow-pink-500/40 transition-all"
@@ -132,7 +133,7 @@ const Navbar: React.FC = () => {
               ))}
               <div className="pt-4">
                 <a
-                  href="https://wa.me/918920625248"
+                  href="https://wa.me/919312622229?text=Hi%20GlamXpress!%20I%20would%20like%20to%20book%20an%20appointment."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="block w-full text-center bg-gradient-to-r from-pink-500 to-purple-600 text-white px-6 py-4 rounded-2xl font-black shadow-lg"

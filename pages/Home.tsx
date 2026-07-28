@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Star, Clock, ShieldCheck, MapPin, X, ZoomIn, PlayCircle, Sparkles, MessageCircle, Users, Home as HomeIcon, Award, User, Phone, Instagram, CheckCircle, CalendarCheck, Headset } from 'lucide-react';
+import { ArrowRight, Star, Clock, ShieldCheck, MapPin, X, ZoomIn, PlayCircle, Sparkles, MessageCircle, Users, Home as HomeIcon, Award, User, Phone, Instagram, CheckCircle, CalendarCheck, Headset, Quote } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import { SERVICES, PROFESSIONALS } from '../constants';
 import PromoPopup from '../components/PromoPopup';
@@ -125,7 +125,7 @@ Date: ${date}
 Time: ${time}
 Address: ${address}`;
 
-    const whatsappUrl = `https://wa.me/918920625248?text=${encodeURIComponent(message)}`;
+    const whatsappUrl = `https://wa.me/919312622229?text=${encodeURIComponent(message)}`;
 
     window.open(whatsappUrl, '_blank');
   };
@@ -209,7 +209,7 @@ Address: ${address}`;
               <motion.a
                 whileHover={{ scale: 1.05, y: -2 }}
                 whileTap={{ scale: 0.95 }}
-                href="https://wa.me/918920625248?text=Hi%20I%20want%20to%20book%20GlamXpress%20beauty%20service"
+                href="https://wa.me/919312622229?text=Hi%20GlamXpress!%20I%20would%20like%20to%20book%20a%20beauty%20service.%20Please%20help%20me."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center justify-center gap-3 px-12 py-5 bg-[#25D366] text-white font-black rounded-full transition-all shadow-[0_20px_50px_rgba(37,211,102,0.2)] hover:shadow-[0_20px_50px_rgba(37,211,102,0.4)] text-lg relative z-30"
@@ -394,7 +394,7 @@ Address: ${address}`;
                 </ul>
                 <div className="mt-12">
                   <a
-                    href="https://wa.me/918920625248?text=Hi%20I%20want%20to%20book%20Makeup%20Service"
+                    href="https://wa.me/919312622229?text=Hi%20GlamXpress!%20I%20want%20to%20book%20Bridal%20Makeup.%20Please%20share%20availability%20and%20pricing."
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 px-8 py-4 bg-pink-600 text-white font-black rounded-2xl hover:bg-pink-700 transition-all shadow-lg shadow-pink-500/30"
@@ -444,7 +444,7 @@ Address: ${address}`;
                 </ul>
                 <div className="mt-12">
                   <a
-                    href="https://wa.me/918920625248?text=Hi%20I%20want%20to%20book%20Hairstyling%20Service"
+                    href="https://wa.me/919312622229?text=Hi%20GlamXpress!%20I%20want%20to%20book%20Hair%20Styling.%20Please%20help%20me."
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 px-8 py-4 bg-purple-600 text-white font-black rounded-2xl hover:bg-purple-700 transition-all shadow-lg shadow-purple-500/30"
@@ -780,7 +780,7 @@ Address: ${address}`;
                   </div>
 
                   <a
-                    href={`https://wa.me/918920625248?text=Hi%20I%20want%20to%20book%20${encodeURIComponent(item.name)}%20service`}
+                    href={`https://wa.me/919312622229?text=${encodeURIComponent(`Hi GlamXpress! I have checked your pricing and want to book ${item.name}. Please share details.`)}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-full text-center py-4 bg-pink-50 text-pink-600 font-black rounded-xl group-hover:bg-pink-600 group-hover:text-white transition-all duration-300 shadow-sm"
@@ -887,6 +887,206 @@ Address: ${address}`;
         </div>
       </section>
 
+      {/* Meet Your Artist Section */}
+      <section id="artist" className="py-24 bg-gradient-to-b from-white via-pink-50/50 to-white relative overflow-hidden">
+        {/* Ambient background glows */}
+        <div className="absolute top-1/4 -left-20 w-96 h-96 bg-pink-300/25 rounded-full blur-3xl pointer-events-none" />
+        <div className="absolute bottom-1/4 -right-20 w-96 h-96 bg-purple-300/25 rounded-full blur-3xl pointer-events-none" />
+
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+            
+            {/* Left Side: Photo with Floating Effect and Soft Luxury Glow */}
+            <motion.div
+              initial={{ opacity: 0, x: -40 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.8 }}
+              className="lg:col-span-5 flex justify-center relative"
+            >
+              <motion.div 
+                animate={{ y: [0, -10, 0] }}
+                transition={{ repeat: Infinity, duration: 6, ease: "easeInOut" }}
+                className="relative w-full max-w-md aspect-[4/5] rounded-[3rem] p-3 bg-gradient-to-tr from-pink-500 via-purple-500 to-pink-300 shadow-[0_20px_60px_rgba(219,39,119,0.25)] hover:shadow-[0_25px_70px_rgba(219,39,119,0.35)] transition-shadow duration-500"
+              >
+                <div className="w-full h-full rounded-[2.5rem] overflow-hidden bg-white relative group">
+                  <img
+                    src="/artists/shivani-shakya-1.jpg"
+                    alt="Shivani Shakya - Founder & Lead Makeup Artist"
+                    className="w-full h-full object-cover object-center scale-[1.18] group-hover:scale-[1.25] transition-transform duration-700 ease-out"
+                    referrerPolicy="no-referrer"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-gray-950/80 via-transparent to-transparent opacity-85" />
+
+                  {/* Image Card Overlay */}
+                  <div className="absolute bottom-6 left-6 right-6 p-4 rounded-2xl bg-white/15 backdrop-blur-md border border-white/25 text-white shadow-lg">
+                    <p className="text-[11px] font-extrabold uppercase tracking-widest text-pink-300 mb-0.5">
+                      Founder & Lead Makeup Artist
+                    </p>
+                    <p className="text-2xl font-black tracking-tight text-white">
+                      Shivani Shakya
+                    </p>
+                  </div>
+                </div>
+
+                {/* Certification Badge */}
+                <motion.div 
+                  whileHover={{ scale: 1.05 }}
+                  className="absolute -bottom-6 -right-3 sm:-right-6 bg-white/95 backdrop-blur-md px-5 py-3.5 rounded-2xl shadow-2xl border border-pink-100/90 flex items-center gap-3 z-20"
+                >
+                  <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-pink-600 to-purple-600 text-white flex items-center justify-center font-black shadow-md shadow-pink-500/30">
+                    <CheckCircle className="w-5 h-5 text-white" />
+                  </div>
+                  <div>
+                    <p className="text-[10px] font-black text-pink-600 uppercase tracking-widest">Verified Pro</p>
+                    <p className="text-sm font-black text-gray-900 flex items-center gap-1">
+                      <span>✔ Certified Bridal Makeup Artist</span>
+                    </p>
+                  </div>
+                </motion.div>
+              </motion.div>
+            </motion.div>
+
+            {/* Right Side: Information, Description, Quote, Badges, Stats, Socials & CTA */}
+            <motion.div
+              initial={{ opacity: 0, x: 40 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.8 }}
+              className="lg:col-span-7 flex flex-col justify-center"
+            >
+              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gradient-to-r from-pink-100 to-purple-100 text-pink-700 text-xs font-black uppercase tracking-widest mb-4 w-fit border border-pink-200/70 shadow-sm">
+                <Sparkles className="w-3.5 h-3.5 text-pink-600 animate-pulse" />
+                <span>Meet Your Artist</span>
+              </div>
+
+              <h2 className="text-4xl sm:text-5xl font-black text-gray-900 tracking-tight leading-tight mb-2">
+                Shivani Shakya
+              </h2>
+              <p className="text-xl font-black text-transparent bg-clip-text bg-gradient-to-r from-pink-600 to-purple-600 mb-6">
+                Founder & Lead Makeup Artist
+              </p>
+
+              {/* Description */}
+              <p className="text-gray-600 text-lg font-medium leading-relaxed mb-6">
+                Shivani Shakya is the Founder & Lead Makeup Artist at GlamXpress. With 5+ years of professional experience, she specializes in Bridal Makeup, HD Makeup, Party Makeup, Engagement Looks and Premium Hairstyling. Her mission is to make every client look beautiful, confident and camera-ready through personalized beauty services at home using hygienic practices and premium products.
+              </p>
+
+              {/* Founder Quote */}
+              <div className="mb-8 p-5 rounded-2xl bg-gradient-to-r from-pink-50/80 via-purple-50/40 to-white border-l-4 border-pink-500 shadow-sm relative">
+                <Quote className="w-6 h-6 text-pink-400/50 absolute top-3 right-4" />
+                <p className="text-gray-800 font-semibold italic text-base sm:text-lg leading-snug">
+                  &ldquo;Every woman deserves to look confident, beautiful, and unforgettable.&rdquo;
+                </p>
+                <p className="text-xs font-black text-pink-600 uppercase tracking-widest mt-2">
+                  — Shivani Shakya
+                </p>
+              </div>
+
+              {/* Highlight Tags */}
+              <div className="mb-8">
+                <h4 className="text-xs font-black text-gray-400 uppercase tracking-widest mb-3">Expertise & Service Guarantee</h4>
+                <div className="flex flex-wrap gap-2.5">
+                  {[
+                    'Bridal Specialist',
+                    'HD Makeup Expert',
+                    'Party Makeup',
+                    'Premium Hairstylist',
+                    'Home Service Expert',
+                    'Hygienic Products'
+                  ].map((badge, idx) => (
+                    <motion.div
+                      key={idx}
+                      whileHover={{ scale: 1.04, y: -2 }}
+                      className="flex items-center gap-2 px-4 py-2 bg-white rounded-full border border-pink-100 shadow-sm text-gray-800 font-bold text-sm hover:border-pink-300 hover:shadow-md transition-all"
+                    >
+                      <CheckCircle className="w-4 h-4 text-emerald-500 flex-shrink-0" />
+                      <span>{badge}</span>
+                    </motion.div>
+                  ))}
+                </div>
+              </div>
+
+              {/* Four Statistic Cards (Glassmorphism) */}
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-8">
+                {[
+                  { value: '500+', label: 'Happy Clients' },
+                  { value: '5+', label: 'Years Experience' },
+                  { value: '150+', label: 'Bridal Makeovers' },
+                  { value: '4.9★', label: 'Client Rating' }
+                ].map((stat, idx) => (
+                  <motion.div
+                    key={idx}
+                    whileHover={{ y: -5, scale: 1.02 }}
+                    className="p-4 rounded-2xl bg-white/80 backdrop-blur-md border border-pink-100/90 shadow-sm text-center hover:shadow-lg hover:border-pink-300 transition-all duration-300 group"
+                  >
+                    <p className="text-2xl sm:text-3xl font-black text-transparent bg-clip-text bg-gradient-to-r from-pink-600 to-purple-600 mb-1 group-hover:scale-105 transition-transform">
+                      {stat.value}
+                    </p>
+                    <p className="text-xs font-bold text-gray-600">
+                      {stat.label}
+                    </p>
+                  </motion.div>
+                ))}
+              </div>
+
+              {/* Social Icons & CTA Container */}
+              <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-6">
+                {/* Premium CTA Button */}
+                <motion.a
+                  whileHover={{ scale: 1.04 }}
+                  whileTap={{ scale: 0.96 }}
+                  href="#booking"
+                  className="inline-flex items-center justify-center gap-3 px-8 py-4.5 bg-gradient-to-r from-pink-600 to-purple-600 text-white font-black rounded-full transition-all shadow-[0_15px_35px_rgba(219,39,119,0.35)] hover:shadow-[0_20px_45px_rgba(219,39,119,0.5)] border border-white/20 text-lg group"
+                >
+                  <span>Book Your Appointment</span>
+                  <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
+                </motion.a>
+
+                {/* Social & Contact Icons */}
+                <div className="flex items-center justify-center sm:justify-start gap-3">
+                  <motion.a
+                    whileHover={{ scale: 1.15, y: -2 }}
+                    whileTap={{ scale: 0.9 }}
+                    href="https://www.instagram.com/glamxpress.in/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title="Follow on Instagram"
+                    className="w-12 h-12 rounded-full bg-white border border-pink-100 shadow-sm flex items-center justify-center text-pink-600 hover:bg-gradient-to-tr hover:from-pink-500 hover:to-purple-600 hover:text-white hover:border-transparent transition-all duration-300"
+                  >
+                    <Instagram className="w-5 h-5" />
+                  </motion.a>
+
+                  <motion.a
+                    whileHover={{ scale: 1.15, y: -2 }}
+                    whileTap={{ scale: 0.9 }}
+                    href="https://wa.me/919312622229?text=Hi%20Shivani!%20I%20would%20like%20to%20book%20an%20appointment%20with%20you."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title="Chat on WhatsApp"
+                    className="w-12 h-12 rounded-full bg-white border border-pink-100 shadow-sm flex items-center justify-center text-emerald-600 hover:bg-[#25D366] hover:text-white hover:border-transparent transition-all duration-300"
+                  >
+                    <MessageCircle className="w-5 h-5" />
+                  </motion.a>
+
+                  <motion.a
+                    whileHover={{ scale: 1.15, y: -2 }}
+                    whileTap={{ scale: 0.9 }}
+                    href="tel:+919312622229"
+                    title="Call Artist"
+                    className="w-12 h-12 rounded-full bg-white border border-pink-100 shadow-sm flex items-center justify-center text-purple-600 hover:bg-purple-600 hover:text-white hover:border-transparent transition-all duration-300"
+                  >
+                    <Phone className="w-5 h-5" />
+                  </motion.a>
+                </div>
+              </div>
+
+            </motion.div>
+
+          </div>
+        </div>
+      </section>
+
       {/* Contact Section */}
       <section id="contact" className="py-24 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -909,8 +1109,8 @@ Address: ${address}`;
                     <User className="w-6 h-6" />
                   </div>
                   <div>
-                    <h4 className="text-sm font-black text-pink-600 uppercase tracking-widest mb-1">Owner</h4>
-                    <p className="text-2xl font-black text-gray-900">Raveena Shakya</p>
+                    <h4 className="text-sm font-black text-pink-600 uppercase tracking-widest mb-1">Founder & Lead Makeup Artist</h4>
+                    <p className="text-2xl font-black text-gray-900">Shivani Shakya</p>
                   </div>
                 </div>
 
@@ -920,7 +1120,7 @@ Address: ${address}`;
                   </div>
                   <div>
                     <h4 className="text-sm font-black text-pink-600 uppercase tracking-widest mb-1">Phone</h4>
-                    <a href="tel:8920625248" className="text-2xl font-black text-gray-900 hover:text-pink-600 transition-colors">8920625248</a>
+                    <a href="tel:+919312622229" className="text-2xl font-black text-gray-900 hover:text-pink-600 transition-colors">9312622229</a>
                   </div>
                 </div>
 
@@ -949,7 +1149,7 @@ Address: ${address}`;
                   Scan the QR or click below to start your booking on WhatsApp. We're ready to bring the salon to you!
                 </p>
                 <a
-                  href="https://wa.me/918920625248?text=Hi%20I%20want%20to%20book%20GlamXpress%20beauty%20service"
+                  href="https://wa.me/919312622229?text=Hi%20GlamXpress!%20I%20have%20an%20enquiry%20regarding%20your%20services."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center justify-center gap-4 w-full py-6 bg-[#25D366] text-white font-black rounded-2xl hover:bg-[#20bd5a] transition-all shadow-xl shadow-green-500/20 text-xl"
@@ -1188,7 +1388,7 @@ Address: ${address}`;
             ].map((img, index) => (
               <motion.a
                 key={index}
-                href="https://www.instagram.com/"
+                href="https://www.instagram.com/glamxpress.in/"
                 target="_blank"
                 rel="noopener noreferrer"
                 initial={{ opacity: 0, scale: 0.9 }}
@@ -1214,7 +1414,7 @@ Address: ${address}`;
             <motion.a
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              href="https://www.instagram.com/"
+              href="https://www.instagram.com/glamxpress.in/"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-3 px-10 py-5 bg-pink-600 text-white font-black rounded-full hover:bg-pink-700 transition-all shadow-xl shadow-pink-500/20"
@@ -1250,7 +1450,7 @@ Address: ${address}`;
               <motion.a
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
-                href="https://wa.me/918920625248?text=Hi%20I%20want%20to%20book%20GlamXpress%20beauty%20service"
+                href="https://wa.me/919312622229?text=Hi%20GlamXpress!%20I%20would%20like%20to%20book%20a%20beauty%20service.%20Please%20help%20me."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center justify-center gap-3 px-12 py-6 bg-white text-pink-600 font-black rounded-full hover:bg-pink-50 transition-all shadow-2xl shadow-black/20 text-lg w-full sm:w-auto"

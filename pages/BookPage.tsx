@@ -109,7 +109,7 @@ Date: ${formData.date}
 Time: ${formData.time}
 Address: ${formData.address}, ${formData.area}, ${formData.city}`;
 
-        const whatsappUrl = `https://wa.me/918920625248?text=${encodeURIComponent(message)}`;
+        const whatsappUrl = `https://wa.me/919312622229?text=${encodeURIComponent(message)}`;
         window.open(whatsappUrl, '_blank');
         
         // Navigate home after opening WhatsApp
